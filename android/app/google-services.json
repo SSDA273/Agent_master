@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "338706570895",
+    "project_id": "mercury-agent-app",
+    "storage_bucket": "mercury-agent-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338706570895:android:0544af595af615ca0ddafa",
+        "android_client_info": {
+          "package_name": "com.agent.unitey_agent"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "338706570895-8mvt45o75uc9ri1uq7vtp30l0o346r0l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBptPoPn1x1YNjs7IIfBU86Z-BwgDC8cEo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "338706570895-8mvt45o75uc9ri1uq7vtp30l0o346r0l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
