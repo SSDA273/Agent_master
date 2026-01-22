@@ -12,7 +12,7 @@ BillListModel _$BillListModelFromJson(Map<String, dynamic> json) =>
       result: (json['result'] as List<dynamic>?)
           ?.map((e) => BillResultModel.fromJson(e as Map<String, dynamic>))
           .toList(),
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
     );
 
 Map<String, dynamic> _$BillListModelToJson(BillListModel instance) =>

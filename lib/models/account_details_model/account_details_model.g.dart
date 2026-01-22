@@ -8,7 +8,7 @@ part of 'account_details_model.dart';
 
 AccountDetailsModel _$AccountDetailsModelFromJson(Map<String, dynamic> json) =>
     AccountDetailsModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: json['result'] == null
           ? null

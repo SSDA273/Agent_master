@@ -8,7 +8,7 @@ part of 'pay_response_model.dart';
 
 PayResponseModel _$PayResponseModelFromJson(Map<String, dynamic> json) =>
     PayResponseModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: json['result'] == null
           ? null

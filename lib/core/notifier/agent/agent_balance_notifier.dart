@@ -22,7 +22,8 @@ class AgentBalanceNotifier extends ChangeNotifier {
       final statusCode = detailsData['statusCode'];
       if(statusCode == 200){
         isLoading = false;
-        _accountBalance = detailsData['result']['balance'];
+        final result = detailsData['result'];
+        _accountBalance = result != null ? result['balance']?.toString() ?? '0' : '0';
         notifyListeners();
       }
 

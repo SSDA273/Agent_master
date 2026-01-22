@@ -12,7 +12,7 @@ EntityInfoModel _$EntityInfoModelFromJson(Map<String, dynamic> json) =>
       result: json['result'] == null
           ? null
           : EntityResultModel.fromJson(json['result'] as Map<String, dynamic>),
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
     );
 
 Map<String, dynamic> _$EntityInfoModelToJson(EntityInfoModel instance) =>

@@ -14,6 +14,8 @@ class CustomerTransactionResult {
   @JsonKey(name: 'createdAt') final DateTime? date;
   @JsonKey(name: 'billpayments') final BillsInfoModel? billsInfo;
   @JsonKey(name: 'remittance') final RemittanceInfoModel? remittanceInfo;
+  // @JsonKey(name: 'billsInfo') final BillsInfoModel? billsInfo;
+  // @JsonKey(name: 'remittanceInfo') final RemittanceInfoModel? remittanceInfo;   //used for checking by shamanth.
   @JsonKey(name: 'customer') final CustomerNameModel? customer;
 
   CustomerTransactionResult({

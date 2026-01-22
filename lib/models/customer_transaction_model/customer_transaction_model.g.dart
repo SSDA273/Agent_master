@@ -9,7 +9,7 @@ part of 'customer_transaction_model.dart';
 CustomerTransactionModel _$CustomerTransactionModelFromJson(
         Map<String, dynamic> json) =>
     CustomerTransactionModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: (json['result'] as List<dynamic>?)
           ?.map((e) =>

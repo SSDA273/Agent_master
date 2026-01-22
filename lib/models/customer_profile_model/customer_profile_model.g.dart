@@ -14,7 +14,7 @@ CustomerProfileModel _$CustomerProfileModelFromJson(
           ? null
           : CustomerResultModel.fromJson(
               json['result'] as Map<String, dynamic>),
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
     );
 
 Map<String, dynamic> _$CustomerProfileModelToJson(

@@ -10,8 +10,8 @@ BillersValidateModel _$BillersValidateModelFromJson(
         Map<String, dynamic> json) =>
     BillersValidateModel(
       required: json['required'] as bool?,
-      maxLength: json['maxLength'] as int?,
-      minLength: json['minLength'] as int?,
+      maxLength: (json['maxLength'] as num?)?.toInt(),
+      minLength: (json['minLength'] as num?)?.toInt(),
     );
 
 Map<String, dynamic> _$BillersValidateModelToJson(

@@ -8,7 +8,7 @@ part of 'otp_response_model.dart';
 
 OTPResponseModel _$OTPResponseModelFromJson(Map<String, dynamic> json) =>
     OTPResponseModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: json['result'] == null
           ? null

@@ -47,12 +47,20 @@ class CustomerTransactionScreen extends StatelessWidget {
                   itemBuilder: (context,index) {
                     final recentCustomer = snapshot.getCustomerModel!.result![index];
                     return RecentWidget(
-                      transactionId: recentCustomer.transactionId!,
-                      type: recentCustomer.transactionType!,
-                      amount: recentCustomer.transactionType == "remittance"? (recentCustomer.remittanceInfo!.amountSent!+ recentCustomer.remittanceInfo!.totalFee!):(recentCustomer.billsInfo!.debitAmount!+ recentCustomer.billsInfo!.totalFee!),
+                      // transactionId: recentCustomer.transactionId!,
+                      // type: recentCustomer.transactionType!,
+                      // amount: recentCustomer.transactionType == "remittance"? (recentCustomer.remittanceInfo!.amountSent!+ recentCustomer.remittanceInfo!.totalFee!):(recentCustomer.billsInfo!.debitAmount!+ recentCustomer.billsInfo!.totalFee!),
+                      // status: true,
+                      // date: recentCustomer.date!,
+                      // customerName: recentCustomer.customer!.firstName!,
+                      transactionId: recentCustomer.transactionId ?? 'N/A',
+                      type: recentCustomer.transactionType ?? 'Unknown',
+                      amount: recentCustomer.transactionType == "remittance"
+                          ? ((recentCustomer.remittanceInfo?.amountSent ?? 0.0) + (recentCustomer.remittanceInfo?.totalFee ?? 0.0))
+                          : ((recentCustomer.billsInfo?.debitAmount ?? 0.0) + (recentCustomer.billsInfo?.totalFee ?? 0.0)),
                       status: true,
-                      date: recentCustomer.date!,
-                      customerName: recentCustomer.customer!.firstName!,
+                      date: recentCustomer.date ?? DateTime.now(),
+                      customerName: recentCustomer.customer?.firstName ?? 'Unknown',
                     );
                   },
                   separatorBuilder:(context,_) {

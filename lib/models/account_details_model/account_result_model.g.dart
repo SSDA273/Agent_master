@@ -8,7 +8,7 @@ part of 'account_result_model.dart';
 
 AccountResultModel _$AccountResultModelFromJson(Map<String, dynamic> json) =>
     AccountResultModel(
-      count: json['count'] as int,
+      count: (json['count'] as num).toInt(),
       data: AccountDataModel.fromJson(json['data'] as Map<String, dynamic>),
     );
 

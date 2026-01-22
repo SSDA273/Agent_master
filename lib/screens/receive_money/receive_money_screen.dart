@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:provider/provider.dart';
-import 'package:qr_flutter/qr_flutter.dart';
+//import 'package:qr_flutter/qr_flutter.dart';
+import 'package:pretty_qr_code/pretty_qr_code.dart';
 import 'package:unitey_agent/constant/asset_manager.dart';
 import 'package:unitey_agent/constant/color_manger.dart';
 import 'package:unitey_agent/constant/constants.dart';
@@ -51,10 +52,14 @@ class ReceiveMoneyScreen extends StatelessWidget {
                       style: Theme.of(context).textTheme.titleMedium!.copyWith(color: ColorManager.primary),
                     ),
                     kSizedBox16,
-                    QrImage(
+                    // QrImage(
+                    //   data: "QRCode from ${AppStrings.appName}",
+                    //   version: QrVersions.auto,
+                    //   size: 200,
+                    // ),
+                    PrettyQrView.data(
                       data: "QRCode from ${AppStrings.appName}",
-                      version: QrVersions.auto,
-                      size: 200,
+                      decoration: const PrettyQrDecoration(),
                     ),
                     kSizedBox16,
                     Text("Request sender to scan this QR code.",

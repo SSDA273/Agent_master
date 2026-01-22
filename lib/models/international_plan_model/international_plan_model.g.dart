@@ -9,7 +9,7 @@ part of 'international_plan_model.dart';
 InternationalPlanModel _$InternationalPlanModelFromJson(
         Map<String, dynamic> json) =>
     InternationalPlanModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: (json['result'] as List<dynamic>?)
           ?.map((e) => PlanResultModel.fromJson(e as Map<String, dynamic>))

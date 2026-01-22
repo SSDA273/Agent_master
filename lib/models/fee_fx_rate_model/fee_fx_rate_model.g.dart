@@ -8,7 +8,7 @@ part of 'fee_fx_rate_model.dart';
 
 FeeFxRateModel _$FeeFxRateModelFromJson(Map<String, dynamic> json) =>
     FeeFxRateModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: json['result'] == null
           ? null

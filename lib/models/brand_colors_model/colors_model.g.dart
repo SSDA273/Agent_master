@@ -7,7 +7,7 @@ part of 'colors_model.dart';
 // **************************************************************************
 
 ColorsModel _$ColorsModelFromJson(Map<String, dynamic> json) => ColorsModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: json['result'] == null
           ? null

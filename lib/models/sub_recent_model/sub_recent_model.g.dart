@@ -8,7 +8,7 @@ part of 'sub_recent_model.dart';
 
 SubRecentModel _$SubRecentModelFromJson(Map<String, dynamic> json) =>
     SubRecentModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: json['result'] == null
           ? null

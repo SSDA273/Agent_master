@@ -13,7 +13,7 @@ BeneficiaryModel _$BeneficiaryModelFromJson(Map<String, dynamic> json) =>
           ?.map(
               (e) => BeneficiaryResultModel.fromJson(e as Map<String, dynamic>))
           .toList(),
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
     );
 
 Map<String, dynamic> _$BeneficiaryModelToJson(BeneficiaryModel instance) =>

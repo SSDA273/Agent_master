@@ -53,7 +53,7 @@ BeneficiaryResultModel _$BeneficiaryResultModelFromJson(
       updatedAt: json['updatedAt'] == null
           ? null
           : DateTime.parse(json['updatedAt'] as String),
-      v: json['v'] as int?,
+      v: (json['v'] as num?)?.toInt(),
       bankAccountType: json['bank_account_type'] as String?,
     );
 

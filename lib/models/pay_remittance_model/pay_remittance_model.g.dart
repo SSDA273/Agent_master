@@ -8,7 +8,7 @@ part of 'pay_remittance_model.dart';
 
 PayRemittanceModel _$PayRemittanceModelFromJson(Map<String, dynamic> json) =>
     PayRemittanceModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: json['result'] == null
           ? null

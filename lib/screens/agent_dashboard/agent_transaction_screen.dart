@@ -47,14 +47,22 @@ class AgentTransactionScreen extends StatelessWidget {
                     final recentData = snapshot.getRecentModel!.result![index];
 
                     return RecentWidget(
-                      transactionId: recentData.referenceId!,
-                        type: recentData.referenceType!,
-                        amount: recentData.amount!,
-                        date: recentData.date!,
-                        status: recentData.verify!,
+                      // transactionId: recentData.referenceId!,
+                      //   type: recentData.referenceType!,
+                      //   amount: recentData.amount!,
+                      //   date: recentData.date!,
+                      //   status: recentData.verify!,
+                      //   customerName: recentData.referenceType == "Remittance"
+                      //   ? recentData.customerName!.firstName!
+                      //   : recentData.customer!.firstName!,
+                      transactionId: recentData.referenceId ?? 'N/A',
+                        type: recentData.referenceType ?? 'Unknown',
+                        amount: recentData.amount ?? 0.0,
+                        date: recentData.date ?? DateTime.now(),
+                        status: recentData.verify ?? false,
                         customerName: recentData.referenceType == "Remittance"
-                        ? recentData.customerName!.firstName!
-                        : recentData.customer!.firstName!,
+                        ? (recentData.customerName?.firstName ?? 'Unknown')
+                        : (recentData.customer?.firstName ?? 'Unknown'),
 
                     );
                   },

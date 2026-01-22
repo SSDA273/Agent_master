@@ -14,9 +14,9 @@ SubRecentList _$SubRecentListFromJson(Map<String, dynamic> json) =>
       serviceId: json['service_id'] as String,
       accountId: json['account_id'] as String,
       billerId: json['biller_id'] as String,
-      debitAmount: json['debit_amount'] as int,
+      debitAmount: (json['debit_amount'] as num).toInt(),
       debitAmountCurrency: json['debit_amount_currency'] as String,
-      totalFee: json['total_fee'] as int,
+      totalFee: (json['total_fee'] as num).toInt(),
       paymentType: json['payment_type'] as String,
       updatedAt: DateTime.parse(json['updatedAt'] as String),
       billers:

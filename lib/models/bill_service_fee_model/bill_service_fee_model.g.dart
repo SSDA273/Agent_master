@@ -8,7 +8,7 @@ part of 'bill_service_fee_model.dart';
 
 BillServiceFeeModel _$BillServiceFeeModelFromJson(Map<String, dynamic> json) =>
     BillServiceFeeModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: json['result'] == null
           ? null

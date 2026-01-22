@@ -8,7 +8,7 @@ part of 'customer_list_model.dart';
 
 CustomerListModel _$CustomerListModelFromJson(Map<String, dynamic> json) =>
     CustomerListModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: (json['result'] as List<dynamic>?)
           ?.map((e) => ListResultModel.fromJson(e as Map<String, dynamic>))

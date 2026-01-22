@@ -8,7 +8,7 @@ part of 'billers_list_model.dart';
 
 BillersListModel _$BillersListModelFromJson(Map<String, dynamic> json) =>
     BillersListModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
     )..result = (json['result'] as List<dynamic>?)
         ?.map((e) => BillersResultModel.fromJson(e as Map<String, dynamic>))

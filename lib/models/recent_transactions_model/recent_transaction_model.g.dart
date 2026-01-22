@@ -9,7 +9,7 @@ part of 'recent_transaction_model.dart';
 RecentTransactionModel _$RecentTransactionModelFromJson(
         Map<String, dynamic> json) =>
     RecentTransactionModel(
-      statusCode: json['statusCode'] as int,
+      statusCode: (json['statusCode'] as num).toInt(),
       message: json['message'] as String,
       result: (json['result'] as List<dynamic>?)
           ?.map(

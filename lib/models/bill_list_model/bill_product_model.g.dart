@@ -26,7 +26,7 @@ BillProductModel _$BillProductModelFromJson(Map<String, dynamic> json) =>
       updatedAt: json['updatedAt'] == null
           ? null
           : DateTime.parse(json['updatedAt'] as String),
-      v: json['__v'] as int?,
+      v: (json['__v'] as num?)?.toInt(),
       serviceSubCategoryId: json['service_sub_category_id'] as String?,
       serviceCategoryId: json['service_category_id'] as String?,
       logo: json['logo'] as String?,
